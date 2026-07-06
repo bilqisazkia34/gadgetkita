@@ -1,0 +1,14 @@
+
+        body { font-family: 'Inter', sans-serif; }
+        /* Smooth subtle animation for cards */
+        .product-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        /* Hide scrollbar for cleaner look in modals */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    
+
+
+        @keyframes slideInRight { from { transform: translateX(100%); } to { transform: translateX(0); } }
+        .scale-100 { transform: scale(1) !important; }
+    
